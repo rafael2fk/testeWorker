@@ -1,0 +1,12 @@
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\bin\Debug\net9.0\Vendas.Integration.deps.json
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\bin\Debug\net9.0\Vendas.Integration.dll
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\bin\Debug\net9.0\Vendas.Integration.pdb
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\Vendas.Integration.csproj.AssemblyReference.cache
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\Vendas.Integration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\Vendas.Integration.AssemblyInfoInputs.cache
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\Vendas.Integration.AssemblyInfo.cs
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\Vendas.Integration.csproj.CoreCompileInputs.cache
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\Vendas.Integration.dll
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\refint\Vendas.Integration.dll
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\Vendas.Integration.pdb
+C:\Avaliacao2\Teste1-ServicoCSharp\Teste1-ServicoCSharp\src\Vendas.Integration\obj\Debug\net9.0\ref\Vendas.Integration.dll

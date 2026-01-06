@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vendas.Worker", "src\Vendas.Worker\Vendas.Worker.csproj", "{CE3F35FA-FB71-408D-9637-3D216109AB70}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vendas.Integration", "src\Vendas.Integration\Vendas.Integration.csproj", "{6C50AFD0-5155-4413-ACAD-0E53A8589C17}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE3F35FA-FB71-408D-9637-3D216109AB70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE3F35FA-FB71-408D-9637-3D216109AB70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE3F35FA-FB71-408D-9637-3D216109AB70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE3F35FA-FB71-408D-9637-3D216109AB70}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C50AFD0-5155-4413-ACAD-0E53A8589C17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C50AFD0-5155-4413-ACAD-0E53A8589C17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C50AFD0-5155-4413-ACAD-0E53A8589C17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C50AFD0-5155-4413-ACAD-0E53A8589C17}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAF571DB-0558-43A6-9E9D-427D9561177C}
+	EndGlobalSection
+EndGlobal
